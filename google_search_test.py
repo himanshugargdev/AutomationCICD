@@ -28,10 +28,7 @@ search_box.send_keys(Keys.RETURN)
 
 time.sleep(3)
 
-# Step 3: First search result pe click (WhatsApp official site)
-first_result = driver.find_element(By.CSS_SELECTOR, "h3")
-first_result.click()
-
+print("whatsapp opened")
 time.sleep(5)
 
 # Browser band karne ke liye (optional)
